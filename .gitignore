@@ -1,0 +1,9 @@
+node_modules/
+www/
+android/
+.DS_Store
+npm-debug.log*
+*.keystore
+*.jks
+key.properties
+.env

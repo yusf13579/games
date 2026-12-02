@@ -1,0 +1,25 @@
+{
+  "name": "tarneeb-majlis",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Arabic-first Tarneeb card game for mobile, offline bots and local Wi-Fi multiplayer.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "postinstall": "node scripts/copy-socket-client.js",
+    "prepare:mobile": "node scripts/prepare-mobile.js",
+    "android:add": "npx cap add android",
+    "android:sync": "npm run prepare:mobile && npx cap sync android",
+    "android:open": "npx cap open android",
+    "test": "node tests/game.simulation.test.js"
+  },
+  "dependencies": {
+    "@capacitor/core": "^8.0.0",
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^8.0.0",
+    "@capacitor/cli": "^8.0.0"
+  }
+}

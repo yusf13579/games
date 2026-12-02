@@ -1,0 +1,8 @@
+{
+  "appId": "com.majlis.tarneeb",
+  "appName": "مجلس طرنيب",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "http"
+  }
+}
